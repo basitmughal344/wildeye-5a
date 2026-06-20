@@ -85,6 +85,19 @@ All coordinates are normalized to [0, 1] relative to image width and height.
 
 ---
 
+## Dataset Figures
+
+| Figure | Description |
+|---|---|
+| ![Class Distribution](figures/1.png) | **Class Distribution** — Number of images per class across the full dataset |
+| ![Bounding Box Size Analysis](figures/2.png) | **Bounding Box Size Analysis** — Distribution of bounding box width, height, and area relative to frame size |
+| ![BBox Width vs Height](figures/3.png) | **Bounding Box Width vs Height** — Scatter plot per class showing aspect ratio diversity |
+| ![Train/Val/Test Split](figures/9.png) | **Train / Val / Test Split** — Image and annotation counts per class across all three splits |
+| ![Spatial Heatmap per Class](figures/5_spatial_heatmap_per_class.png) | **Spatial Heatmap per Class** — Where animals appear in the frame, per species |
+| ![Spatial Heatmap All](figures/5a_spatial_heatmap_all.png) | **Spatial Heatmap (All Classes)** — Combined spatial distribution of all annotations |
+
+---
+
 ## Data Sources
 
 Frames were extracted from open-source wildlife videos across multiple platforms. All source URLs are available in `Manifest_dataset.csv`.
