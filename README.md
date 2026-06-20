@@ -46,11 +46,11 @@ wildeye-5/
 
 | ID | Class | Description |
 |---|---|---|
-| 0 | Wolf | Grey wolf (*Canis lupus*) |
-| 1 | Fox | Red fox (*Vulpes vulpes*) |
-| 2 | Bear | Brown/black bear (*Ursus arctos / Ursus americanus*) |
-| 3 | Wild Boar | Wild boar (*Sus scrofa*) |
-| 4 | Deer | European/white-tailed deer (*Cervidae*) |
+| 0 | Wolf | All wolf species and subspecies |
+| 1 | Fox | All fox species and subspecies |
+| 2 | Bear | All bear species and subspecies |
+| 3 | Wild Boar | All wild boar species and subspecies |
+| 4 | Deer | All deer species and subspecies |
 
 ---
 
