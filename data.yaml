@@ -1,0 +1,20 @@
+# YOLO dataset configuration for Final dataset1
+# Wild animal monitoring dataset - 5 classes
+# 36,128 images / 43,467 annotations (bounding boxes)
+#
+# Split 70/15/15 (train/val/test) by source video/group, stratified by class,
+# to avoid frame-level data leakage between splits.
+
+path: C:/Final dataset updated after paper written/Final Dataset/dataset partioned/Final dataset1  # dataset root dir
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+nc: 5
+names:
+  0: Wolf
+  1: Fox
+  2: Bear
+  3: Wild Boar
+  4: Deer
